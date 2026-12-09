@@ -1,4 +1,4 @@
---1 <Mark Levi Canales>
+--1 <Mark Levi Canales> 
 
 CREATE TABLE public.items (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),

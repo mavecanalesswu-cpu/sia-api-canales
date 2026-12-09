@@ -19,4 +19,4 @@ CREATE TABLE public.orders (
         )),
 
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
-);
+); 
