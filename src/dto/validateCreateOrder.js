@@ -16,7 +16,14 @@ function validateCreateOrder(payload) {
     }
         if (!Number.isInteger(item.quantity) || item.quantity <= 0) {
                 errors.push(`Item ${index + 1}: quantity must be positive integer.`);
-        }
-    });
+         }
+      });
+    }
+
+    return {
+        isValid: errors.length === 0,
+        errors,
+    };
 }
-}
+
+module.exports ={ validateCreateOrder };
